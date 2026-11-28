@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O'qituvchilar | ENGLISH LIFE Education Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <div class="brand-icon">EL</div>
+        <div>ENGLISH <span>LIFE</span></div>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" data-i18n="nav_home">Bosh sahifa</a>
+        <a href="about.html" data-i18n="nav_about">Biz haqimizda</a>
+        <a href="courses.html" data-i18n="nav_courses">Kurslar</a>
+        <a href="teachers.html" class="active" data-i18n="nav_teachers">O'qituvchilar</a>
+        <a href="index.html#results" data-i18n="nav_results">Natijalar</a>
+        <a href="contact.html" data-i18n="nav_contact">Aloqa</a>
+      </nav>
+      <div class="nav-actions">
+        <select class="lang-select" aria-label="Language Selector">
+          <option value="uz">UZ</option>
+          <option value="ru">RU</option>
+          <option value="en">EN</option>
+        </select>
+        <button class="theme-toggle" aria-label="Toggle Dark Mode"><i class="fa-solid fa-moon"></i></button>
+        <a href="contact.html" class="btn btn-primary btn-sm nav-apply-desktop" data-i18n="nav_apply">Ro'yxatdan o'tish</a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Open Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1 data-i18n="teachers_title">Professional ustozlarimiz</h1>
+      <p data-i18n="teachers_subtitle">Sizga bilim berishga va maqsadlaringizga yetaklashga tayyor tajribali o'qituvchilar.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="sample-notice" data-i18n="sample_teachers_note">
+        Eslatma: Quyida o'qituvchilar bo'limi uchun namuna profillar keltirilgan.
+      </div>
+
+      <div class="teachers-grid">
+        <div class="teacher-card reveal">
+          <div class="teacher-photo">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80" alt="Sample Teacher 1">
+          </div>
+          <div class="teacher-info">
+            <span class="teacher-subject">English & IELTS (Sample)</span>
+            <h3>Malika Karimova [Sample]</h3>
+            <p class="teacher-exp">Experience: Sample Profile</p>
+            <p class="teacher-bio">Specializes in General English, academic writing, and communicative speaking sessions.</p>
+            <div class="teacher-socials">
+              <a href="contact.html" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+              <a href="contact.html" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="teacher-card reveal">
+          <div class="teacher-photo">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80" alt="Sample Teacher 2">
+          </div>
+          <div class="teacher-info">
+            <span class="teacher-subject">IT & Web Development (Sample)</span>
+            <h3>Sardor Alimov [Sample]</h3>
+            <p class="teacher-exp">Experience: Sample Profile</p>
+            <p class="teacher-bio">Guides students through frontend fundamentals, JavaScript, and Python project building.</p>
+            <div class="teacher-socials">
+              <a href="contact.html" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+              <a href="contact.html" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="teacher-card reveal">
+          <div class="teacher-photo">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=80" alt="Sample Teacher 3">
+          </div>
+          <div class="teacher-info">
+            <span class="teacher-subject">Korean & Japanese (Sample)</span>
+            <h3>Nilufar Rustamova [Sample]</h3>
+            <p class="teacher-exp">Experience: Sample Profile</p>
+            <p class="teacher-bio">Helps learners master East Asian writing systems and structured exam preparation.</p>
+            <div class="teacher-socials">
+              <a href="contact.html" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+              <a href="contact.html" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="teacher-card reveal">
+          <div class="teacher-photo">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80" alt="Sample Teacher 4">
+          </div>
+          <div class="teacher-info">
+            <span class="teacher-subject">Mathematics (Sample)</span>
+            <h3>Jasur Toshmatov [Sample]</h3>
+            <p class="teacher-exp">Experience: Sample Profile</p>
+            <p class="teacher-bio">Focuses on logical reasoning, school curriculum mastery, and advanced problem solving.</p>
+            <div class="teacher-socials">
+              <a href="contact.html" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+              <a href="contact.html" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 ENGLISH LIFE Education Center. <span data-i18n="footer_rights">Barcha huquqlar himoyalangan.</span></span>
+        <a href="index.html" data-i18n="nav_home">Bosh sahifa</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/language.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

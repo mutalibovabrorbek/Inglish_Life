@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biz haqimizda | ENGLISH LIFE Education Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <div class="brand-icon">EL</div>
+        <div>ENGLISH <span>LIFE</span></div>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" data-i18n="nav_home">Bosh sahifa</a>
+        <a href="about.html" class="active" data-i18n="nav_about">Biz haqimizda</a>
+        <a href="courses.html" data-i18n="nav_courses">Kurslar</a>
+        <a href="teachers.html" data-i18n="nav_teachers">O'qituvchilar</a>
+        <a href="index.html#results" data-i18n="nav_results">Natijalar</a>
+        <a href="contact.html" data-i18n="nav_contact">Aloqa</a>
+      </nav>
+      <div class="nav-actions">
+        <select class="lang-select" aria-label="Language Selector">
+          <option value="uz">UZ</option>
+          <option value="ru">RU</option>
+          <option value="en">EN</option>
+        </select>
+        <button class="theme-toggle" aria-label="Toggle Dark Mode"><i class="fa-solid fa-moon"></i></button>
+        <a href="contact.html" class="btn btn-primary btn-sm nav-apply-desktop" data-i18n="nav_apply">Ro'yxatdan o'tish</a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Open Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1 data-i18n="nav_about">Biz haqimizda</h1>
+      <p data-i18n="hero_subtitle">Zamonaviy ta'lim, tajribali ustozlar va samarali metodika orqali o'z maqsadlaringizga erishing.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container hero-grid">
+      <div class="reveal">
+        <span class="section-badge">ENGLISH LIFE</span>
+        <h2 class="section-title" data-i18n="why_title">Nega aynan English Life ni tanlashadi?</h2>
+        <p style="color:var(--text-secondary); margin-bottom:1.25rem;" data-i18n="footer_about">
+          Zamonaviy ta'lim standartlari asosida xorijiy tillar, IT va aniq fanlarni o'rgatuvchi o'quv markazi.
+        </p>
+        <p style="color:var(--text-secondary); margin-bottom:1.75rem;" data-i18n="why_subtitle">
+          Har bir o'quvchining individual salohiyatini ochish uchun yaratilgan qulay va zamonaviy muhit.
+        </p>
+        <a href="courses.html" class="btn btn-primary" data-i18n="hero_btn_courses">Kurslarni ko'rish</a>
+      </div>
+      <div class="hero-image-card reveal">
+        <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=900&q=85" alt="English Life Campus">
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+          <h3 data-i18n="why_1_t">Tajribali ustozlar</h3>
+          <p data-i18n="why_1_d">O'z sohasining mutaxassislari va yuqori malakali pedagoglar jamoasi.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon"><i class="fa-solid fa-lightbulb"></i></div>
+          <h3 data-i18n="why_2_t">Zamonaviy metodika</h3>
+          <p data-i18n="why_2_d">Interaktiv darslar va xalqaro standartlarga asoslangan o'quv dasturlari.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon"><i class="fa-solid fa-school"></i></div>
+          <h3 data-i18n="why_3_t">Shinam o'quv xonalari</h3>
+          <p data-i18n="why_3_d">Zamonaviy texnologiyalar bilan jihozlangan yorug' va qulay auditoriyalar.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon"><i class="fa-solid fa-award"></i></div>
+          <h3 data-i18n="why_8_t">Sertifikat va yutuqlar</h3>
+          <p data-i18n="why_8_d">Kursni muvaffaqiyatli tamomlagan bitiruvchilarga maxsus sertifikatlar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 ENGLISH LIFE Education Center. <span data-i18n="footer_rights">Barcha huquqlar himoyalangan.</span></span>
+        <a href="index.html" data-i18n="nav_home">Bosh sahifa</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/language.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

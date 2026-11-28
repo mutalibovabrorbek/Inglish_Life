@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aloqa | ENGLISH LIFE Education Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <div class="brand-icon">EL</div>
+        <div>ENGLISH <span>LIFE</span></div>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" data-i18n="nav_home">Bosh sahifa</a>
+        <a href="about.html" data-i18n="nav_about">Biz haqimizda</a>
+        <a href="courses.html" data-i18n="nav_courses">Kurslar</a>
+        <a href="teachers.html" data-i18n="nav_teachers">O'qituvchilar</a>
+        <a href="index.html#results" data-i18n="nav_results">Natijalar</a>
+        <a href="contact.html" class="active" data-i18n="nav_contact">Aloqa</a>
+      </nav>
+      <div class="nav-actions">
+        <select class="lang-select" aria-label="Language Selector">
+          <option value="uz">UZ</option>
+          <option value="ru">RU</option>
+          <option value="en">EN</option>
+        </select>
+        <button class="theme-toggle" aria-label="Toggle Dark Mode"><i class="fa-solid fa-moon"></i></button>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Open Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1 data-i18n="contact_title">Aloqa ma'lumotlari</h1>
+      <p data-i18n="reg_subtitle">Ma'lumotlaringizni qoldiring, mutaxassislarimiz siz bilan bog'lanib barcha savollaringizga javob berishadi.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container reg-contact-grid">
+      <div class="form-card">
+        <h2 style="margin-bottom:1.25rem;" data-i18n="reg_title">Bepul konsultatsiya va sinov darsiga yoziling</h2>
+        <form id="registrationForm" novalidate>
+          <div class="form-group">
+            <label for="regName" data-i18n="form_name">To'liq ismingiz</label>
+            <input type="text" id="regName" class="form-control" placeholder="Ism Familiya" required>
+            <span class="error-msg" id="nameError">Iltimos, to'liq ismingizni kiriting.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="regPhone" data-i18n="form_phone">Telefon raqamingiz</label>
+            <input type="tel" id="regPhone" class="form-control" placeholder="+998 (__) ___-__-__" required>
+            <span class="error-msg" id="phoneError">Iltimos, to'g'ri telefon raqam kiriting.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="regCourse" data-i18n="form_course">Kursni tanlang</label>
+            <select id="regCourse" class="form-control" required>
+              <option value="">-- Kursni tanlang --</option>
+              <option value="english">English Language (General / IELTS / Speaking)</option>
+              <option value="arabic">Arabic Language</option>
+              <option value="it">IT & Programming</option>
+              <option value="japanese">Japanese Language (JLPT)</option>
+              <option value="german">German Language</option>
+              <option value="russian">Russian Language</option>
+              <option value="korean">Korean Language (TOPIK)</option>
+              <option value="mathematics">Mathematics</option>
+            </select>
+            <span class="error-msg" id="courseError">Iltimos, yo'nalishni tanlang.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="regTime" data-i18n="form_time">Qulay o'qish vaqti</label>
+            <select id="regTime" class="form-control">
+              <option value="morning" data-i18n="time_morning">Ertalabki (09:00 - 12:00)</option>
+              <option value="afternoon" data-i18n="time_afternoon">Kunduzgi (14:00 - 17:00)</option>
+              <option value="evening" data-i18n="time_evening">Kechki (17:00 - 20:00)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="regMessage" data-i18n="form_msg">Qo'shimcha xabar (ixtiyoriy)</label>
+            <textarea id="regMessage" rows="3" class="form-control"></textarea>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:0.85rem;">
+            <button type="submit" class="btn btn-primary" style="flex:1;" data-i18n="form_submit">Ariza yuborish</button>
+            <a href="#" id="whatsappContactBtn" target="_blank" rel="noopener" class="btn btn-outline" style="display:none;">
+              <i class="fa-brands fa-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+          <div id="formStatus" class="form-status"></div>
+        </form>
+      </div>
+
+      <div class="contact-info-card">
+        <h3 data-i18n="contact_title">Aloqa ma'lumotlari</h3>
+        <p data-i18n="contact_desc">Savollaringiz bormi? Biz bilan bog'laning yoki markazimizga tashrif buyuring.</p>
+        <ul class="contact-list">
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong data-i18n="contact_addr_label">Manzil (Namuna)</strong>
+              <span data-i18n="contact_addr_val">[Manzil placeholder: O'zbekiston, shahar, ko'cha nomi]</span>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <strong data-i18n="contact_phone_label">Telefon (Namuna)</strong>
+              <span data-i18n="contact_phone_val">[Telefon placeholder: +998 XX XXX-XX-XX]</span>
+            </div>
+          </li>
+          <li>
+            <i class="fa-regular fa-clock"></i>
+            <div>
+              <strong data-i18n="contact_hours_label">Ish vaqti (Namuna)</strong>
+              <span data-i18n="contact_hours_val">[Ish vaqti placeholder: Dushanba - Shanba, 09:00 - 20:00]</span>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-share-nodes"></i>
+            <div>
+              <strong data-i18n="contact_social_label">Ijtimoiy tarmoqlar (Namuna)</strong>
+              <span>Telegram: [Link placeholder] • Instagram: [Link placeholder]</span>
+            </div>
+          </li>
+        </ul>
+        <div class="map-placeholder">
+          <i class="fa-solid fa-map-location-dot" style="font-size:1.6rem; margin-bottom:0.5rem; color:#60a5fa;"></i>
+          <span data-i18n="map_placeholder_text">Google Maps xarita joylashuvi (Haqiqiy manzil kiritilgach ulanadi)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 ENGLISH LIFE Education Center. <span data-i18n="footer_rights">Barcha huquqlar himoyalangan.</span></span>
+        <a href="index.html" data-i18n="nav_home">Bosh sahifa</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/language.js"></script>
+  <script src="js/form.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
